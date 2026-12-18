@@ -1,28 +1,30 @@
-## About Me
+# Paulo Vieira
 
-I'm a software developer with several years of experience working with a wide range of tools, technologies, and processes. I consider myself agnostic about technology, which means I'm open to using whatever tools are best for solving a particular problem.
+**Senior Software Engineer | Distributed Systems & Full-Stack**
 
-My focus is on improving the software development life cycle, from design to deployment. I'm passionate about finding ways to make development faster, more efficient, and more enjoyable. 
+Senior Software Engineer with several years of experience designing, building, and evolving distributed systems and full-stack applications.
 
-In particular, I'm a huge enthusiast of agile and DevOps culture. I believe that these methodologies are essential for delivering high-quality software in a timely and efficient manner. 
+My work spans event-driven architectures, resilient backend services, and modern web interfaces with React and TypeScript. I enjoy solving complex engineering problems, taking technical ownership, and building software that is scalable, observable, and reliable in production.
 
-🔭 I’m currently working as a full-stack developer at Duck Creek Technologies in a collaborative, autonomous, and cross-functional team with a huge focus on usability, high availability, low latency, and scalability. 
-Recently I'm working more often with ReactJS, Typescript, .Net Core, Jest, Playwright and Azure DevOps.
+## Technologies & Areas of Interest
 
-📫 Feel free to [contact me](mailto:psvieira.ti@gmail.com) if you have any questions or just want to say hello!
+- **Languages & Frameworks:** TypeScript, JavaScript, React, Node.js, C#, .NET
+- **Distributed Systems:** Azure Service Bus, Kafka, asynchronous processing, idempotency, concurrency control
+- **Data:** Cosmos DB, SQL Server, PostgreSQL, Redis
+- **Cloud & Infrastructure:** Azure, Kubernetes, Docker, Terraform, Helm
+- **Reliability:** Observability, monitoring, circuit breakers, load testing, resilience engineering
+- **Testing:** Playwright, xUnit, Vitest, Jest, Cypress
 
+## Currently
 
-<!--
-**psergiovieira/psergiovieira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working on payment integrations and distributed payment-processing systems at **Duck Creek Technologies**, focusing on reliability, transaction integrity, and production observability.
 
-Here are some ideas to get you started:
+## Side Projects
 
--  🌱 I’m currently learning ....
--  ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
--  How to reach me: ...
--  ...
-- ⚡ Fun fact: ...
--->
+- **[HistoryTour](https://history-tour.com/)** — Mobile history guide for exploring nearby streets, parks, and landmarks via an interactive map, audio storytelling, archival photos, accessible transcriptions, and offline support *(live on Android and iOS)*.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/psvieira)
+- [GitHub](https://github.com/psergiovieira)
+- Email: [psvieira.ti@gmail.com](mailto:psvieira.ti@gmail.com)
